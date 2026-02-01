@@ -1,32 +1,25 @@
-@font-face {
-  font-family: 'MevaraTrial';
-  src: url('../fonts/MevaraTrial-Regular.otf') format('opentype');
-  font-weight: normal;
-  font-style: normal;
+* {
+  user-select: none;
 }
-
 
 body {
-  color: rgb(255, 255, 255);
-  background-color: rgb(34, 34, 34);
-  font-family: 'MevaraTrial', serif;
+  color: #362315;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #FAEBD7, #F5F5DC);
+  margin: 0;
+  padding: 40px;
 }
 
-span {
- font-family: 'Courier New', monospace;
-} 
-
-
-ul {
-  display: flex;
-  justify-content: space-between;
-  list-style-type: none;
-  align-items: center;
-  padding: 16px;
+h1 {
+  color: #312216;
 }
 
 a {
-  color: rgb(255, 255, 255);
+  color: #392617;
+}
+
+header {
+  text-align: center;
 }
 
 header img {
@@ -34,26 +27,17 @@ header img {
   height: 150px;
   object-fit: cover;
   border-radius: 50%;
-  border: 3px solid rgb(241, 239, 239);
-
-}
-
-.center {
-  text-align: center;
-}
-
-h1 {
-  color: rgb(171, 166, 166);
-}
-
-footer img {
-  width: 40px;
-  height: 40px;
+  border: 1.5px solid #4b311d;
 }
 
 footer {
   display: flex;
   justify-content: center;
+}
+
+footer img {
+  width: 40px;
+  height: 40px;
 }
 
 footer a {
@@ -63,105 +47,153 @@ footer a {
 
 footer p {
   margin-top: 2px;
+  color: #333;
 }
 
 .container {
   padding: 0px 50px;
 }
 
-nav a:hover {
-  color: rgb(86, 86, 86);
+#projetos h3 {
+  text-align: center;
+  color: #4b311d;
+  margin-bottom: 30px;
+  font-size: 2rem;
 }
 
-.pasta .imagem {
-  height: 600px;
-  width: 60%;
-
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
-.pasta .imagem2 {
-  height: 600px;
-
+.card {
+  background: #ffffffa8;
+  width: 300px;
+  height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 2px 8px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
 }
 
-@media (max-width: 768px) {
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  transition: height 0.5s ease;
+}
+
+.carousel img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.carousel img.active {
+  opacity: 1;
+}
+
+.card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  text-align: center;
+  overflow-y: hidden;
+  transition: opacity 0.5s ease;
+}
+
+.card.expanded .carousel {
+  height: 0;
+}
+
+.card.expanded .card-content {
+  opacity: 1;
+}
+
+.card-content h4 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 10px;
+  background: #e4d3bdc4;
+  color: #362517;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #e1cfb8;
+}
+
+#sobre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sobre-conteudo {
+  text-align: center;
+  max-width: 500px; /* mantém limite mas adapta melhor */
+  margin: 30px auto; /* centraliza na tela */
+  padding: 25px;
+  background: #ffffff4e; /* fundo branco translúcido elegante */
+  border-radius: 12px; /* cantos arredondados */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15); /* sombra suave */
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #362315;
+}
+
+
+@media (max-width: 600px) {
   body {
-    color: rgb(255, 255, 255);
-    background-color: rgb(34, 34, 34);
-    font-family: 'MevaraTrial', serif;
-  }
-
-  ul {
-    display: flex;
-    justify-content: space-between;
-    list-style-type: none;
-    align-items: center;
-    padding: 16px;
-  }
-
-  a {
-    color: rgb(255, 255, 255);
-  }
-
-  header img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid rgb(241, 239, 239);
-
-  }
-
-  .center {
-    text-align: center;
+    padding: 15px;
   }
 
   h1 {
-    color: rgb(171, 166, 166);
+    font-size: 1.5rem;
   }
 
-  footer img {
-    width: 40px;
-    height: 40px;
+  #projetos h3 {
+    font-size: 1.3rem;
   }
 
-  footer {
-    display: flex;
-    justify-content: center;
+  .card {
+    max-width: 100%;
   }
 
-  footer a {
-    margin: 20px;
-    text-align: center;
+  .carousel {
+    height: 140px;
   }
 
-  footer p {
-    margin-top: 2px;
+  .card-content p {
+    font-size: 0.85rem;
   }
-
-  .container {
-    padding: 0px 50px;
-  }
-
-  nav a:hover {
-    color: rgb(86, 86, 86);
-  }
-
-  .pasta .imagem {
-    height: 200px;
-    width: 100%;
-    object-fit: contain;
-
-    
-  }
-
-  .pasta .imagem2 {
-    height: 200px;
-    object-fit: contain;
-
-  }
-}
-
-.center h3 {
-  color: rgb(136, 132, 132);
 }

@@ -1,59 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sara Duarte</title>
-    <link rel="icon" type="image/png" href="./img/profile-circle-svgrepo-com (1).svg">
-    <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sara Duarte - Portfólio</title>
+  <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <div class="container">
-        <nav>
-            <ul>
-                <li><a href="index.html">Sobre mim</a></li>
-                <li><a href="project.html">Projetos</a></li>
-            </ul>
-        </nav>
-        <header>
-            <div class="center">
-                <img src="./img/IMG-20251215-WA0008.jpg"></img>
-                <h1>Sara Duarte</h1>
-                <h3>Web Developer</h3>
+  <div class="container">
+    <header>
+      <img src="./img/WhatsApp Image 2026-02-01 at 09.19.43.jpeg" alt="Foto de Sara Duarte">
+      <h1>Sara Duarte</h1>
+      <h3>Web Developer</h3>
+    </header>
+
+    <main>
+      <section id="sobre">
+        <div class="sobre-conteudo">
+          <h3>Sobre mim</h3>
+          <p>Iniciando minha trajetória na área de tecnologia, possuo conhecimentos básicos em C#, HTML, CSS e
+            JavaScript
+            com foco em Front-End Development. Tenho interesse em desenvolvimento de interfaces, experiência do usuário
+            e
+            boas práticas de código, estando em constante evolução e aberta a oportunidades de crescimento profissional
+            e
+            técnico.</p>
+  
+          <p>Possuo certificado de Assistente Administrativo pelo IFRS, com competências em organização, comunicação e
+            trabalho em equipe.</p>
+  
+          <p>Além disso, realizei curso em Psicologia Clínica 60h, desenvolvendo escuta ativa, empatia e
+            ética profissional.</p>
+  
+          <p>Atualmente estou em processo de ingresso no programa Entra 21 com foco em front-end para ampliar meus
+            conhecimentos.
+          </p>
+        </div>
+      </section>
+
+      <section id="projetos">
+        <h3>Projetos</h3>
+        <div class="cards-container">
+
+          <div class="card">
+            <div class="carousel">
+              <img src="./img/imagem1.png" class="active">
+              <img src="./img/imegem2.png">
+              <img src="./img/terceira midia.png">
             </div>
-        </header>
-        <main>
-            <section>
-                <h3>Sobre mim</h3>
-                <p>Iniciando minha trajetória na área de tecnologia, possuo conhecimentos básicos em C#, HTML, CSS e JavaScript com foco em Front-End Development.
-                    Tenho interesse em desenvolvimento de interfaces, experiência do usuário e
-                    boas práticas de código, estando em constante evolução e aberta a oportunidades de crescimento
-                    profissional e técnico.</p>
+            <div class="card-content">
+              <h4>Primeiros Passos na Web</h4>
+              <p>Este site é meu primeiro passo no mundo do desenvolvimento web.</p>
+              <p>Criado com HTML,CSS e JavaScript, ele representa meu aprendizado desde o zero e minha dedicação em construir uma
+                presença digital como desenvolvedora de software.</p>
+              <p>Cada linha de código é parte da minha jornada de evolução como profissional na área de tecnologia.</p>
+            </div>
+          </div>
 
-                <p>Possuo certificado de Assistente Administrativo pelo IFRS, com competências em organização,
-                    comunicação e trabalho em equipe.</p>
+          <div class="card">
+            <div class="card-content">
+              <h4>Calculadora</h4>
+              <p>Este projeto é uma calculadora interativa feita em HTML, CSS e JavaScript.</p>
+              <a href="https://saraevyn.github.io/calculator-JS/" target="_blank" class="btn">Abrir Calculadora</a>
+            </div>
+          </div>
 
-                <p>Além disso, realizei curso em Psicologia Clínica <span>60</span>h, desenvolvendo escuta ativa, empatia e ética
-                    profissional.</p>
+          <div class="card">
+            <div class="card-content">
+              <h4>Início do Entra 21</h4>
+              <p>Este projeto marca minha participação no programa Entra 21, onde estou iniciando minha jornada de aprendizado
+                na tecnologia.</p>
+            </div>
+          </div>
 
-                <p>Atualmente estou em processo de ingresso no programa Entra <span>21</span> para ampliar meus conhecimentos.</p>
+        </div>
+      </section>
 
-            </section>
-        </main>
-        <footer>
-            <a href="https://github.com/Saraevyn" target="_blank" rel="noopener noreferrer">
-                <img src="./img/github-142-svgrepo-com.svg" alt="">
-                <p>Github</p>
-            </a>
-            <a href="https://br.linkedin.com/in/sara-duarte-3433763a7?trk=people-guest_people_search-card"
-                target="_blank" rel="noopener noreferrer">
-                <img src="./img/linkedin-svgrepo-com.svg" alt="">
-                <p>Linkedin</p>
-            </a>
-        </footer>
-    </div>
+    </main>
+
+    <footer id="contato">
+      <a href="https://github.com/Saraevyn" target="_blank" rel="noopener noreferrer">
+        <img src="./img/github-svgrepo-com.svg" alt="Github">
+        <p>Github</p>
+      </a>
+      <a href="https://www.linkedin.com/in/sara-duarte-3433763a7/" target="_blank" rel="noopener noreferrer">
+        <img src="./img/linkedin-svgrepo-com.svg" alt="Linkedin">
+        <p>Linkedin</p>
+      </a>
+    </footer>
+  </div>
+  <script src="script.js"></script>
 </body>
 
 </html>
