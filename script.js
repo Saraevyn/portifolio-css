@@ -6,7 +6,7 @@ document.querySelectorAll('.carousel').forEach(carousel => {
     images[index].classList.remove('active');
     index = (index + 1) % images.length;
     images[index].classList.add('active');
-  }, 3000); // troca a imagem a cada 3 segundos
+  }, 4000);
 });
 
 document.querySelectorAll('.card').forEach(card => { card.addEventListener('click', () => { card.classList.toggle('expanded'); }); });
