@@ -6,8 +6,6 @@ body {
   color: #362315;
   font-family: 'Segoe UI', sans-serif;
   background: linear-gradient(135deg, #FAEBD7, #F5F5DC);
-  margin: 0;
-  padding: 40px;
 }
 
 h1 {
@@ -19,7 +17,7 @@ h1 {
   letter-spacing: 1px;
   text-transform: uppercase;
   text-align: center;
-  margin-bottom: 5px;
+  margin-bottom: 0px;
   position: relative;
 }
 
@@ -27,12 +25,21 @@ h4 {
   color: #392617;
 }
 
+h3 {
+  margin: 6px;
+  margin-bottom: 15px;
+}
+
 a {
   color: #392617;
 }
 
 header {
+  padding-top: 15px;
+  display: flex;
   text-align: center;
+  align-items: center;
+  flex-direction: column;
 }
 
 header img {
@@ -43,7 +50,32 @@ header img {
   border: 1.5px solid #4b311d;
 }
 
+.divider {
+  border-top: 1.5px solid #4b311d9b;
+  width: 40%;
+}
+
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-content {
+  text-align: center;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff4e;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #362315;
+}
+
 footer {
+  padding-top: 20px;
   display: flex;
   justify-content: center;
 }
@@ -63,11 +95,8 @@ footer p {
   color: #333;
 }
 
-.container {
-  padding: 0px 50px;
-}
 
-#projetos h3 {
+#projects h3 {
   text-align: center;
   color: #4b311d;
   margin-bottom: 30px;
@@ -165,26 +194,6 @@ footer p {
   background: #e1cfb8;
 }
 
-#sobre {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.sobre-conteudo {
-  text-align: center;
-  max-width: 500px;
-  margin: 30px auto;
-  padding: 25px;
-  background: #ffffff4e;
-  border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
-  font-size: 1rem;
-  line-height: 1.6;
-  color: #362315;
-}
-
-
 @media (max-width: 600px) {
   body {
     padding: 15px;
@@ -194,7 +203,7 @@ footer p {
     font-size: 1.5rem;
   }
 
-  #projetos h3 {
+  #projects h3 {
     font-size: 1.3rem;
   }
 
