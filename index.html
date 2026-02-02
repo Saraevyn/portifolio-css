@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sara Duarte - Portfólio</title>
   <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
   <div class="container">
     <header>
       <img src="./img/WhatsApp Image 2026-02-01 at 21.46.04.jpeg" alt="Foto de Sara Duarte">
-      <h1>Sara   Duarte</h1>
+      <h1>Sara Duarte</h1>
       <h3>Web Developer</h3>
       <div class="divider"></div>
     </header>
@@ -18,7 +20,8 @@
       <section id="about">
         <div class="about-content">
           <h3>Sobre mim</h3>
-          <p>Iniciando minha trajetória na área de tecnologia  com foco em Front-End Development , possuo conhecimentos básicos em C#, HTML, CSS e
+          <p>Iniciando minha trajetória na área de tecnologia com foco em Front-End Development , possuo conhecimentos
+            básicos em C#, HTML, CSS e
             JavaScript.
             Tenho interesse em desenvolvimento de interfaces, experiência do usuário
             e
@@ -27,10 +30,10 @@
             técnico.</p>
           <p>Possuo certificado de Assistente Administrativo pelo IFRS, com competências em organização, comunicação e
             trabalho em equipe.</p>
-  
+
           <p>Além disso, realizei curso em Psicologia Clínica 60h, desenvolvendo escuta ativa, empatia e
             ética profissional.</p>
-  
+
           <p>Atualmente estou em processo de ingresso no programa Entra 21 para ampliar meus
             conhecimentos.
           </p>
@@ -45,11 +48,14 @@
               <img src="./img/imegem2.png">
               <img src="./img/Sema título.png">
               <img src="./img/Sem título.png">
+              <button class="prev">&#10094;</button> <!-- botao -->
+              <button class="next">&#10095;</button>
             </div>
             <div class="card-content">
               <h4>Primeiros Passos na Web</h4>
               <p>Este site é meu primeiro passo no mundo do desenvolvimento web.</p>
-              <p>Criado com HTML,CSS e JavaScript, ele representa meu aprendizado desde o zero e minha dedicação em construir uma
+              <p>Criado com HTML,CSS e JavaScript, ele representa meu aprendizado desde o zero e minha dedicação em
+                construir uma
                 presença digital como desenvolvedora de software.</p>
               <p>Cada linha de código é parte da minha jornada de evolução como profissional na área de tecnologia.</p>
             </div>
@@ -64,13 +70,20 @@
           <div class="card">
             <div class="card-content">
               <h4>Início do Entra 21</h4>
-              <p>Este projeto marca minha participação no programa Entra 21, onde estou iniciando minha jornada de aprendizado
+              <p>Este projeto marca minha participação no programa Entra 21, onde estou iniciando minha jornada de
+                aprendizado
                 na tecnologia.</p>
             </div>
           </div>
         </div>
       </section>
     </main>
+    <div id="image-modal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="modal-img">
+      <button class="prev">&#10094;</button> <!-- botao -->
+      <button class="next">&#10095;</button>
+    </div>
     <footer id="contact">
       <a href="https://github.com/Saraevyn" target="_blank" rel="noopener noreferrer">
         <img src="./img/github-svgrepo-com.svg" alt="Github">
@@ -84,4 +97,5 @@
   </div>
   <script src="script.js"></script>
 </body>
+
 </html>
