@@ -194,6 +194,27 @@ footer p {
   box-shadow: 0 0 20px rgba(0,0,0,0.5);
 }
 
+.modal button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 50%;
+}
+
+.modal button.prev {
+  left: 10px;
+}
+
+.modal button.next {
+  right: 10px;
+}
+
 .close {
   position: absolute;
   top: 20px;
@@ -203,7 +224,6 @@ footer p {
   font-weight: bold;
   cursor: pointer;
 }
-
 .close:hover {
   color: #ccc;
 }
