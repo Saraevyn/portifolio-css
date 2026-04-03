@@ -50,6 +50,7 @@ nav a:hover {
 }
 
 main {
+    min-height: 65vh; /*bota altura minima como 65% da altura da tela*/
     max-width: 800px;
     margin: 0 auto;
     padding: 40px 20px;
@@ -104,5 +105,4 @@ footer {
     text-align: center;
     padding: 28px 20px;
     font-size: .9rem;
-    margin-top: 40px;
 }
