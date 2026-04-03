@@ -23,7 +23,6 @@ header {
     color: #31241b;
     text-align: center;
     padding: 40px 20px;
-    
 }
 
 header h1 {
@@ -33,6 +32,7 @@ header h1 {
 }
 
 nav {
+    justify-content: center;
     background: #8b7a514b;
     display: flex;
     gap: 4px;
