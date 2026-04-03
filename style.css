@@ -13,6 +13,9 @@ body {
     line-height: 1.6;
     color: #31241b;
     background-color: #f8fafc88;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 header {
@@ -50,10 +53,10 @@ nav a:hover {
 }
 
 main {
-    min-height: 65vh; /*bota altura minima como 65% da altura da tela*/
     max-width: 800px;
     margin: 0 auto;
     padding: 40px 20px;
+    flex: 1; 
 }
 
 section {
@@ -103,6 +106,6 @@ footer {
     background-color: #8b7a517b;
     color: rgba(255, 255, 255, .7);
     text-align: center;
-    padding: 28px 20px;
+    padding: 1rem;
     font-size: .9rem;
 }
