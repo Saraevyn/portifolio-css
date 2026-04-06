@@ -1,7 +1,6 @@
 /* Reset e base */
-*,
-*::before,
-*::after {
+
+* {
     box-sizing: border-box;   /* faz com que padding e border sejam incluídos no cálculo da largura altura */
     margin: 0;                /* remove margens padrão dos elementos */
     padding: 0;               /* remove espaçamentos internos padrão */
@@ -59,6 +58,7 @@ main {
     flex: 1;              /* faz o main ocupar o espaço disponível */
 }
 
+
 section {
     margin-bottom: 32px; /* espaço entre seções */
 }
@@ -77,7 +77,7 @@ h2 {
 }
 
 p {
-    color: #31241b;       /* cor do texto */
+    color: #31241b;       /* cor do texto p */
     margin-bottom: 12px;  /* espaço abaixo de cada parágrafo */
 }
 
